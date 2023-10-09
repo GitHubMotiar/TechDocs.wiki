@@ -1,0 +1,1 @@
+The Calculator app for Windows 10 is a touch-friendly version of the desktop calculator in earlier version of the Windows. The application allows users to open Standard, Scientific and Programmer calculator functionality along with the set of converters between multiple units of measurements and currencies. 
