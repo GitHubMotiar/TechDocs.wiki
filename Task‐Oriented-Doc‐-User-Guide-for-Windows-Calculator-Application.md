@@ -12,6 +12,9 @@ Calculator ships regularly with new features and bug fixes. You can get the late
 ![image](https://github.com/GitHubMotiar/TechDocs/assets/132157562/2dd1de04-2bc3-41b2-ac37-2bd36a2bd087)
 
 2. Click on the Open Navigation icon to switch to different modes.
+
+3.Use Standard mode for basic math, Scientific for advanced, Programmer for binary code, and Date calculation when working with dates.
+
  
 ![image](https://github.com/GitHubMotiar/TechDocs/assets/132157562/9e848c5d-b190-4bc8-bede-8af22ece1b88)
 
