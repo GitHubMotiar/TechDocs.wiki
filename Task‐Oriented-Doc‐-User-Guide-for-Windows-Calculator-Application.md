@@ -13,7 +13,8 @@ Calculator ships regularly with new features and bug fixes. You can get the late
 
 2. Click on the Open Navigation icon to switch to different modes.
 
-3.Use Standard mode for basic math, Scientific for advanced, Programmer for binary code, and Date calculation when working with dates.
+
+3. Use Standard mode for basic math, Scientific for advanced, Programmer for binary code, and Date calculation when working with dates.
 
  
 ![image](https://github.com/GitHubMotiar/TechDocs/assets/132157562/9e848c5d-b190-4bc8-bede-8af22ece1b88)
